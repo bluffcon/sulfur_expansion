@@ -10,7 +10,7 @@
 			{"fallback":" by bluffcon + ArbiterLib", "color":"#cdcdd1","underlined": false,"translate": "mcmeta.sulfur_expansion.3"}
 		],
 
-        "min_format": [121,0],
-        "max_format": [121,0]
+        "min_format": [129,0],
+        "max_format": [129,0]
     }
 }

@@ -15,7 +15,7 @@ Sulfur Expansion cannot be used on Realms because it uses Experimental Settings 
 
 ### Sulfur Balls [Item]
 
-Adult Sulfur Cubes now drop Sulfur Balls when killed. These are a crafting material but also a tool - when looking at a water block, you can use it to store water in a stackable, storable Hydrated Sulfur Ball item!
+Adult Sulfur Cubes now drop 0-4 Sulfur Balls when killed. These are a crafting material but also a tool - when looking at a water block, you can use it to store water in a stackable, storable Hydrated Sulfur Ball item!
 
 You can use the Hydrated Sulfur Ball again and it will place water where you're looking with a 50% chance. It can also place water mid-air.
 
